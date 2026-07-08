@@ -1,0 +1,85 @@
+body{
+    background: linear-gradient(180deg, #4b3a01 0%, #242020 50%, #020007 100%);
+    background-attachment: fixed; 
+    margin: 0;
+    padding: 20px;
+}
+h1{
+    color: rgb(245, 212, 105);
+    text-align: center;
+    font-family: 'Book Antiqua', 'Arial Black', sans-serif; 
+    font-size: 4rem;      
+    letter-spacing: 2px;   
+    text-transform: uppercase; 
+}
+hr{
+    border: none;
+    height: 3px;
+    background-color: rgb(245, 212, 105);
+    margin: 20px 0;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 10px;
+}
+nav ul li {
+    flex: 1;          
+    text-align: center;
+}
+nav ul li a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+    background-color: #f3a358;
+    border-radius: 4px;
+    font-family: 'Book Antiqua', 'Arial Black', sans-serif; 
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(129, 74, 3);
+}
+.p {
+    color: rgb(245, 212, 105);
+    text-align: justify;
+    line-height: 1.5;
+}
+footer {
+    background-color: #0c0600;
+    color: rgb(129, 74, 3);
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+section {
+    margin: 20px 0;
+}
+h3{
+    color: rgb(245, 212, 105);
+    text-align: center;
+    font-family: 'Book Antiqua', 'Arial Black', sans-serif; 
+    font-size: 2rem;      
+    letter-spacing: 2px;   
+    text-transform: uppercase; 
+}
+p{
+    color: rgb(245, 212, 105);
+    text-align: justify;
+    line-height: 1.5;
+}
+tr, td{
+    border: 2px solid rgb(230, 187, 49);
+    padding: 10px;
+    text-align: center;
+}
+table{
+    border-collapse: collapse;
+    width: 23%;
+    height: 500%;
+    table-layout: fixed;
+    color: rgb(245, 212, 105);
+}

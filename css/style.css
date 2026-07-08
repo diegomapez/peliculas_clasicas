@@ -1,0 +1,143 @@
+body{
+    background: linear-gradient(180deg, #4b3a01 0%, #242020 50%, #020007 100%);
+    background-attachment: fixed; 
+    margin: 0;
+    padding: 20px;
+}
+h1 {
+    color: rgb(245, 212, 105);
+    text-align: center;
+    font-family: 'Book Antiqua', 'Arial Black', sans-serif; 
+    font-size: 4rem;      
+    letter-spacing: 2px;   
+    text-transform: uppercase; 
+}
+hr{
+    border: none;
+    height: 3px;
+    background-color: rgb(245, 212, 105);
+    margin: 20px 0;
+}
+.contenedor-peliculas{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+}
+.pelicula {
+    display: flex;
+    flex-direction: row; 
+    align-items: flex-start; 
+    gap: 20px; 
+    background-color: rgba(7, 2, 26, 0.35);
+    padding: 20px;
+    border-radius: 5px;
+}
+.clasico {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 300px; 
+}
+.clasico img {
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.clasico figcaption h3 {
+    color: white;
+    text-transform: uppercase;
+    margin: 5px 0 0 0;
+    text-align: center;
+}
+.texto {
+    flex: 1; 
+    color: rgb(252, 145, 6);
+   background-color: rgba(1, 0, 5, 0.35);
+    border-radius: 5px;
+    padding: 15px;
+}
+.texto p {
+    margin: 0;
+    text-align: left;
+    line-height: 1.5;
+    color: rgb(245, 212, 105); 
+}
+figcaption {
+    text-align: center;
+    color: rgb(245, 212, 105);
+    margin-top: 8px;
+}
+.p {
+    color: rgb(245, 212, 105);
+    text-align: justify;
+    line-height: 1.5;
+}
+footer {
+    background-color: rgba(7, 2, 26, 0.35);
+    color: rgb(245, 212, 105);
+    text-align: center;
+    padding: 20px;
+    position: relative; 
+}
+aside {
+    background-color: rgba(7, 2, 26, 0.35);
+    color: rgb(245, 212, 105);
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 10px;
+}
+nav ul li {
+    flex: 1;          
+    text-align: center;
+}
+nav ul li a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+    background-color: #f3a358;
+    border-radius: 4px;
+    font-family: 'Book Antiqua', 'Arial Black', sans-serif; 
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(129, 74, 3);
+}
+audio {
+    display: block;
+    margin: 0 auto;
+    position: relative;
+}
+table{
+    border-collapse: collapse;
+    width: 500px;
+    height: 300px;
+    table-layout: fixed;
+}
+
+tr, td{
+    border: 2px solid rgb(90, 89, 4);
+    padding: 10px;
+    text-align: center;
+}
+.precios {
+    color: rgb(245, 212, 105);
+    text-align: justify;
+    line-height: 1.5;
+}
+form {
+
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: #f3a358;
+    padding: 20px;
+    border-radius: 4px;
+}
